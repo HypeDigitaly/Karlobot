@@ -6,12 +6,16 @@
   z-index: 9999 !important;
 }
 
-/* === LAUNCHER - CLOSED STATE (with avatar image) === */
-.vfrc-launcher:has(.vfrc-launcher--media-icon) {
+/* === LAUNCHER - CLOSED STATE (title="Open chat agent") === */
+.vfrc-launcher[title="Open chat agent"] {
   background: transparent !important;
   border: none !important;
   width: 100px !important;
   height: 100px !important;
+  min-width: 100px !important;
+  min-height: 100px !important;
+  max-width: 100px !important;
+  max-height: 100px !important;
   padding: 0 !important;
   border-radius: 50% !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
@@ -19,33 +23,38 @@
   overflow: visible !important;
 }
 
-.vfrc-launcher:has(.vfrc-launcher--media-icon) .vfrc-launcher__inner {
+.vfrc-launcher[title="Open chat agent"] .vfrc-launcher__inner {
   width: 100px !important;
   height: 100px !important;
+  min-width: 100px !important;
+  min-height: 100px !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
   background: transparent !important;
 }
 
-.vfrc-launcher:has(.vfrc-launcher--media-icon) .vfrc-launcher__chevron {
+.vfrc-launcher[title="Open chat agent"] .vfrc-launcher__chevron {
   display: none !important;
 }
 
-.vfrc-launcher--media-icon {
+.vfrc-launcher[title="Open chat agent"] .vfrc-launcher--media-icon {
   width: 100px !important;
   height: 100px !important;
+  min-width: 100px !important;
+  min-height: 100px !important;
   border-radius: 50% !important;
   object-fit: cover !important;
+  display: block !important;
 }
 
-.vfrc-launcher:has(.vfrc-launcher--media-icon):hover .vfrc-launcher--media-icon {
+.vfrc-launcher[title="Open chat agent"]:hover .vfrc-launcher--media-icon {
   transform: scale(1.02) !important;
   transition: transform 0.2s ease !important;
 }
 
-/* === LAUNCHER - OPENED STATE (close button with chevron, no image) === */
-.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) {
+/* === LAUNCHER - OPENED STATE (title="Close chat agent") === */
+.vfrc-launcher[title="Close chat agent"] {
   background: #E61929 !important;
   border: none !important;
   width: 48px !important;
@@ -61,11 +70,11 @@
   overflow: hidden !important;
 }
 
-.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)):hover {
+.vfrc-launcher[title="Close chat agent"]:hover {
   background: #B81421 !important;
 }
 
-.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__inner {
+.vfrc-launcher[title="Close chat agent"] .vfrc-launcher__inner {
   width: 48px !important;
   height: 48px !important;
   min-width: 48px !important;
@@ -78,15 +87,21 @@
   background: transparent !important;
 }
 
-.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__chevron {
+.vfrc-launcher[title="Close chat agent"] .vfrc-launcher__chevron {
   display: block !important;
   width: 24px !important;
   height: 24px !important;
   color: white !important;
 }
 
-.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__chevron path {
+.vfrc-launcher[title="Close chat agent"] .vfrc-launcher__chevron path {
   fill: white !important;
+}
+
+.vfrc-launcher[title="Close chat agent"] .vfrc-launcher--media-icon {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 /* === CHAT CONTAINER === */
