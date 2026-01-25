@@ -1,12 +1,13 @@
 /* KARLOBOT - Voiceflow Widget Custom Styles */
 /* Brand: #E61929 (red), #B81421 (dark red), #FCE8EA (light pink) */
 
-/* === LAUNCHER (CLOSED STATE) === */
+/* === LAUNCHER CONTAINER === */
 .vfrc-launcher__container {
   z-index: 9999 !important;
 }
 
-.vfrc-launcher {
+/* === LAUNCHER - CLOSED STATE (with avatar image) === */
+.vfrc-launcher:has(.vfrc-launcher--media-icon) {
   background: transparent !important;
   border: none !important;
   width: 100px !important;
@@ -18,7 +19,7 @@
   overflow: visible !important;
 }
 
-.vfrc-launcher__inner {
+.vfrc-launcher:has(.vfrc-launcher--media-icon) .vfrc-launcher__inner {
   width: 100px !important;
   height: 100px !important;
   display: flex !important;
@@ -27,7 +28,7 @@
   background: transparent !important;
 }
 
-.vfrc-launcher__chevron {
+.vfrc-launcher:has(.vfrc-launcher--media-icon) .vfrc-launcher__chevron {
   display: none !important;
 }
 
@@ -38,9 +39,54 @@
   object-fit: cover !important;
 }
 
-.vfrc-launcher:hover .vfrc-launcher--media-icon {
+.vfrc-launcher:has(.vfrc-launcher--media-icon):hover .vfrc-launcher--media-icon {
   transform: scale(1.02) !important;
   transition: transform 0.2s ease !important;
+}
+
+/* === LAUNCHER - OPENED STATE (close button with chevron, no image) === */
+.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) {
+  background: #E61929 !important;
+  border: none !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+}
+
+.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)):hover {
+  background: #B81421 !important;
+}
+
+.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__inner {
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+}
+
+.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__chevron {
+  display: block !important;
+  width: 24px !important;
+  height: 24px !important;
+  color: white !important;
+}
+
+.vfrc-launcher:not(:has(.vfrc-launcher--media-icon)) .vfrc-launcher__chevron path {
+  fill: white !important;
 }
 
 /* === CHAT CONTAINER === */
