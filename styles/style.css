@@ -1,403 +1,253 @@
-/* ================= RESET ALL BUTTON CONTAINERS FIRST ================= */
-/* Reset all button containers to remove potentially problematic default styling */
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5,
-button.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5,
-.vfrc-launcher,
-.f6dof81,
-.f6dof87.f6dof89,
-.f6dof86.f6dof88,
-div.f6dof87.f6dof89,
-div.f6dof8m.f6dof8o.f6dof8r.f6dof8f,
-div.f6dof87.f6dof89 {
-  width: auto !important;
-  height: auto !important;
-  min-width: auto !important;
-  min-height: auto !important;
-  max-width: none !important;
-  max-height: none !important;
-}
+/* KARLOBOT - Voiceflow Widget Custom Styles */
+/* Brand: #E61929 (red), #B81421 (dark red), #FCE8EA (light pink) */
 
-/* ================= MAIN CONTAINER STYLING (APPLIES TO BOTH STATES) ================= */
-/* Main container positioning */
-._1emja3f9 {
-  position: fixed !important;
+/* === LAUNCHER (CLOSED STATE) === */
+.vfrc-launcher__container {
   z-index: 9999 !important;
 }
 
-/* CLOSED STATE - specific positioning */
-._1emja3f9:has(img[alt="open chat"]),
-._1emja3f9:not(:has(#voiceflow-chat)) {
-  bottom: 15px !important;
-  right: 15px !important;
-}
-
-/* OPENED STATE - specific positioning */
-._1emja3f9:has(#voiceflow-chat) {
-  bottom: 0 !important;
-  right: 0 !important;
-}
-
-/* ================= CLOSED STATE STYLING ================= */
-/* Parent containers in closed state */
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(img[alt="open chat"]),
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(.f6dof8u.f6dof8w.f6dof8h) {
-  width: 100px !important;
-  height: 100px !important;
-  min-width: 100px !important;
-  min-height: 100px !important;
-  max-width: 100px !important;
-  max-height: 100px !important;
-  background-color: transparent !important;
-  border: none !important;
-  border-radius: 50px !important;
-  overflow: visible !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  box-sizing: content-box !important;
-  transform: none !important;
-  position: fixed !important;
-  bottom: 15px !important;
-  right: 15px !important;
-}
-
-/* Additional selectors for parent container in closed state */
-div.f6dof80:has(img[alt="open chat"]) {
-  width: 100px !important;
-  height: 100px !important;
-  min-width: 100px !important;
-  min-height: 100px !important;
-  max-width: 100px !important;
-  max-height: 100px !important;
-}
-
-/* Immediate image container in closed state */
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(img[alt="open chat"]) div.f6dof87.f6dof89,
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(img[alt="open chat"]) div.f6dof86.f6dof88 {
-  width: 100px !important;
-  height: 100px !important;
-  min-width: 100px !important;
-  min-height: 100px !important;
-  max-width: 100px !important;
-  max-height: 100px !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-}
-
-/* Target the actual image in closed state */
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5 img.f6dof8u.f6dof8w.f6dof8h,
-.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5 img[alt="open chat"] {
-  width: 100px !important;
-  height: 100px !important;
-  min-width: 100px !important;
-  min-height: 100px !important;
-  max-width: 100px !important;
-  max-height: 100px !important;
-  border-radius: 50px !important;
-  /* border: 4px solid #6EBC43 !important; */ /* Removed border */
-  object-fit: contain !important;
-  object-position: center !important;
-  display: block !important;
-  padding: 0 !important;
-  margin: 0 auto !important;
-  box-sizing: content-box !important;
-  transform: none !important;
-  aspect-ratio: 1/1 !important;
-}
-
-/* Keyframes for the image glow pulse */
-/* @keyframes pulseImageGlow { ... } */ /* Commented out as animation is removed */
-
-/* ================= OPENED STATE STYLING ================= */
-/* Main container in opened state */
-div._1emja3f9:has(#voiceflow-chat) {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-end !important;
-}
-
-/* Button in opened state - INCREASED SIZE TO 42x42 FROM 36x36 */
-button.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(svg[viewBox="0 0 32 32"]) {
-  width: 42px !important;
-  height: 42px !important;
-  min-width: 42px !important;
-  min-height: 42px !important;
-  max-width: 42px !important;
-  max-height: 42px !important;
-  background-color: #BE1622 !important;
-  border-radius: 9999px !important;
-  overflow: hidden !important;
-  transform: none !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  margin-top: 15px !important;
-  margin-right: 15px !important;
-  margin-bottom: 15px !important;
-  position: relative !important; /* Override fixed position from the default */
-  bottom: auto !important; /* Override bottom from the default */
-  right: auto !important; /* Override right from the default */
-}
-
-/* Additional selectors for parent container in opened state */
-div.f6dof80:has(svg[viewBox="0 0 32 32"]) {
-  width: 42px !important;
-  height: 42px !important;
-  min-width: 42px !important;
-  min-height: 42px !important;
-  max-width: 42px !important;
-  max-height: 42px !important;
-}
-
-/* Container for svg in opened state */
-button.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(svg[viewBox="0 0 32 32"]) div.f6dof87.f6dof89 {
-  width: 42px !important;
-  height: 42px !important;
-  min-width: 42px !important;
-  min-height: 42px !important;
-  max-width: 42px !important;
-  max-height: 42px !important;
-}
-
-/* Arrow icon in opened state - INCREASED PROPORTIONALLY */
-button.vfrc-button._1q15b0b0.c26d8x0._1q15b0b2.vfrc-launcher.f6dof81._1q15b0b0.c26d8x0._1q15b0b5:has(svg[viewBox="0 0 32 32"]) svg {
-  width: 21px !important;
-  height: 21px !important;
-  transform: none !important;
-  object-fit: contain !important;
-}
-
-/* ================= BUTTON TEXT REPLACEMENT ================= */
-/* Replace "Open chat agent" with "Otevřít chatbot" */
-button[title="Open chat agent"] {
-  color: transparent !important;
-  position: relative !important;
-}
-
-button[title="Open chat agent"]::before {
-  content: "Otevřít chatbot" !important;
-  position: absolute !important;
-  top: 0 !important;
-  left: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-}
-
-/* Replace "Close chat agent" with "Zavřít chatbot" */
-button[title="Close chat agent"] {
-  color: transparent !important;
-  position: relative !important;
-}
-
-button[title="Close chat agent"]::before {
-  content: "Zavřít chatbot" !important;
-  position: absolute !important;
-  top: 0 !important;
-  left: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-}
-
-/* ================= OTHER STYLING ================= */
-/* Translation overlay styles - updated approach */
-/* Remove backgrounds and hide original text */
-.vfrc-button_lytjiy0_l7qb7gk0_lytjiv2_lytjiv4,
-button[label="Start new chat"],
-button[label="Cancel"],
-#vfrc-start-chat {
+.vfrc-launcher {
   background: transparent !important;
   border: none !important;
-  color: transparent !important;
-  position: relative !important;
+  width: 100px !important;
+  height: 100px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  cursor: pointer !important;
+  overflow: visible !important;
 }
 
-/* Hide all original text contents */
-.vfrc-button_lytjiy0_l7qb7gk0_lytjiv2_lytjiv4 span,
-button[label="Start new chat"] span,
-button[label="Cancel"] span,
-#vfrc-start-chat span {
+.vfrc-launcher__inner {
+  width: 100px !important;
+  height: 100px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+}
+
+.vfrc-launcher__chevron {
   display: none !important;
 }
 
-/* Start new chat translation - all variations */
-button[label="Start new chat"],
-#vfrc-start-chat {
-  background-color: #BE1622 !important;
-  border-radius: 4px !important;
-  padding: 10px 20px !important;
+.vfrc-launcher--media-icon {
+  width: 100px !important;
+  height: 100px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
 }
 
-button[label="Start new chat"]::before,
-#vfrc-start-chat::before {
-  content: "Začít nový chat" !important;
-  position: absolute !important;
-  left: 50% !important;
-  top: 50% !important;
-  transform: translate(-50%, -50%) !important;
+.vfrc-launcher:hover .vfrc-launcher--media-icon {
+  transform: scale(1.02) !important;
+  transition: transform 0.2s ease !important;
+}
+
+/* === CHAT CONTAINER === */
+.vfrc-chat__container,
+.vfrc-chat__container-inner,
+.vfrc-chat {
+  border-radius: 16px !important;
+}
+
+.vfrc-chat__container {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+  overflow: hidden !important;
+}
+
+/* === HEADER === */
+.vfrc-header {
+  background: linear-gradient(135deg, #E61929 0%, #B81421 100%) !important;
   color: white !important;
-  white-space: nowrap !important;
-  pointer-events: none !important;
-  z-index: 2 !important;
-  font-family: Arial, sans-serif !important;
-  font-size: 16px !important;
 }
 
-/* Cancel translation */
-button[label="Cancel"] {
-  background-color: #BE1622 !important;
-  border-radius: 4px !important;
-  padding: 10px 20px !important;
+.vfrc-header .vfrc-avatar {
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
 }
 
-button[label="Cancel"]::before {
-  content: "Zavřít" !important;
-  position: absolute !important;
-  left: 50% !important;
-  top: 50% !important;
-  transform: translate(-50%, -50%) !important;
+.vfrc-header--title,
+.vfrc-header--button,
+.vfrc-header--icon,
+.vfrc-header--icon svg {
   color: white !important;
-  white-space: nowrap !important;
-  pointer-events: none !important;
-  z-index: 2 !important;
-  font-family: Arial, sans-serif !important;
-  font-size: 16px !important;
 }
 
-/* Message text alignment */
-.vfrc-message {
-  text-align: left !important;
-  justify-content: flex-start !important;
+.vfrc-header--icon svg {
+  fill: white !important;
 }
 
-/* Ensure message content is also left-aligned */
-.vfrc-message > * {
-  text-align: left !important;
-  margin-left: 0 !important;
+.vfrc-header--button {
+  background: transparent !important;
+  border: none !important;
 }
 
-/* In case there are any flex containers within the message */
-.vfrc-message div {
-  justify-content: flex-start !important;
-  align-items: flex-start !important;
+.vfrc-header--button:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
 }
 
-/* Aggressive translation targeting for "Chat has ended" text */
-.t1cwqp2,
-div.t1cwqp2,
-.t1cwqp1,
-div.t1cwqp1,
-div[class^="t1cwqp"],
-div[class*="t1cwqp"] {
-    color: transparent !important;
-    font-size: 0 !important;
-    visibility: hidden !important;
-    position: relative !important;
-    display: block !important;
-    height: 30px !important;
-    width: 100% !important;
-    margin: 8px 0 !important;
-}
-
-/* Target any potential child elements */
-.t1cwqp2 *,
-div.t1cwqp2 *,
-.t1cwqp1 *,
-div.t1cwqp1 *,
-div[class^="t1cwqp"] *,
-div[class*="t1cwqp"] * {
-    color: transparent !important;
-    font-size: 0 !important;
-    visibility: hidden !important;
-}
-
-/* Insert translated text */
-.t1cwqp2::after,
-div.t1cwqp2::after,
-.t1cwqp1::after,
-div.t1cwqp1::after,
-div[class^="t1cwqp"]::after,
-div[class*="t1cwqp"]::after {
-    content: "Chat byl ukončen" !important;
-    visibility: visible !important;
-    color: #5F7CA0 !important;
-    font-family: "Open Sans", Arial, sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    line-height: 1.5 !important;
-    text-align: center !important;
-    position: absolute !important;
-    left: 50% !important;
-    top: 50% !important;
-    transform: translate(-50%, -50%) !important;
-    width: 100% !important;
-    display: block !important;
-}
-
-/* Remove all previous translation attempts */
-div[class*="t1cwqp"]::before,
-div:has(> span:only-child:contains("Chat has ended"))::before,
-div[class*="t1cwqp"] > span,
-div[class*="t1cwqp"] > div {
-    display: none !important;
-}
-
-/* ADDED TEXT ALIGNMENT FIX */
-/* For all chat message containers */
+/* === MESSAGES === */
 .vfrc-message,
-div[class*="vfrc-chat-dialog"],
-div[class*="knxm730"],
-div[class*="_15emaa"],
-div[class*="vfrc-user-response"],
-div[class*="vfrc-system-response"],
-div[class*="g3dqfd"],
-div[class*="response-content"],
-div[class*="streaming-response-container"] {
+.vfrc-system-response,
+.vfrc-system-response--container,
+.vfrc-message .markdown,
+.vfrc-message .markdown p {
   text-align: left !important;
 }
 
-/* For text elements */
-.vfrc-message span,
-.vfrc-message p,
-div[class*="vfrc-message"] * {
-  text-align: left !important;
+.vfrc-system-response--action .vfrc-button {
+  background: #FCE8EA !important;
+  color: #E61929 !important;
+  border: 1px solid #E61929 !important;
+  border-radius: 20px !important;
 }
 
-/* ================= PROACTIVE MESSAGE STYLING ================= */
-/* Adjust vertical position of the proactive message container */
-/* The original 'bottom: 100%' positions the bottom edge of this container
-   at the top edge of its parent. Adding margin-bottom pushes it further up. */
-._6r9xee0 {
-  margin-bottom: 60px !important; /* Move upwards by 50px */
+.vfrc-system-response--action .vfrc-button:hover {
+  background: #E61929 !important;
+  color: white !important;
 }
 
-/* Style the inner proactive message div for the animated border */
-div._6r9xee3.o231sh1 {
-  position: relative !important;
-  z-index: 0 !important;
-  border-radius: 10px !important;
-  border: 1px solid #BE1622 !important;
-  background-color: #ffffff !important;
-  color: #000000 !important;
-  opacity: 1 !important;
-
-  /* Restore ONLY scale pulse animation */
-  /* animation: pulseScale 1.8s ease-in-out infinite !important; */
-  transform-origin: center center !important;
+.vfrc-system-response .vfrc-avatar {
+  border: 2px solid #FCE8EA !important;
 }
 
-/* Restore Keyframes for the pulsing scale */
-/* @keyframes pulseScale { ... } */
+/* === INPUT & FOOTER === */
+.vfrc-footer {
+  background: white !important;
+}
 
-/* REMOVE Keyframes for pulsing background color */
-/* @keyframes pulseColor { ... } */
+.vfrc-input-container {
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 24px !important;
+}
 
-/* Ensure text inside is visible above the background color */
-div._6r9xee3.o231sh1 > * {
-    position: relative;
-    z-index: 1;
+.vfrc-input-container:focus-within {
+  border-color: #E61929 !important;
+  box-shadow: 0 0 0 2px rgba(230, 25, 41, 0.1) !important;
+}
+
+.vfrc-chat-focus-ring {
+  border-color: #E61929 !important;
+}
+
+.vfrc-chat-input__send,
+.vfrc-footer__content-scroll-to-bottom-button {
+  background: #E61929 !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+.vfrc-chat-input__send:hover:not(:disabled) {
+  background: #B81421 !important;
+}
+
+.vfrc-chat-input__send:disabled {
+  background: #ccc !important;
+  opacity: 0.6 !important;
+}
+
+.vfrc-chat-input__send-icon {
+  color: white !important;
+}
+
+.vfrc-chat-input__audio-input,
+.vfrc-chat-input__audio-input-icon {
+  color: #E61929 !important;
+}
+
+.vfrc-chat-input__audio-input:hover {
+  color: #B81421 !important;
+}
+
+#vfrc-start-chat,
+.vfrc-footer__start-button .vfrc-button {
+  background: #E61929 !important;
+  color: white !important;
+  border-radius: 8px !important;
+  border: none !important;
+}
+
+#vfrc-start-chat:hover,
+.vfrc-footer__start-button .vfrc-button:hover {
+  background: #B81421 !important;
+}
+
+/* === PRIVACY SCREEN === */
+.vfrc-privacy {
+  background: white !important;
+  border-radius: 16px !important;
+}
+
+.vfrc-privacy__title {
+  color: #E61929 !important;
+  font-weight: 600 !important;
+}
+
+.vfrc-privacy__description {
+  color: #666 !important;
+}
+
+.vfrc-privacy__primary-button {
+  background: #E61929 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 8px !important;
+}
+
+.vfrc-privacy__primary-button:hover {
+  background: #B81421 !important;
+}
+
+.vfrc-privacy__secondary-button {
+  color: #E61929 !important;
+  border: 1px solid #E61929 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+}
+
+.vfrc-privacy__secondary-button:hover {
+  background: #FCE8EA !important;
+}
+
+.vfrc-privacy__secondary-button-icon,
+.vfrc-privacy__secondary-button-label {
+  color: #E61929 !important;
+}
+
+/* === ASSISTANT INFO === */
+.vfrc-assistant-info {
+  text-align: center !important;
+}
+
+.vfrc-assistant-info--avatar {
+  border: 3px solid #E61929 !important;
+  border-radius: 50% !important;
+}
+
+.vfrc-assistant-info--title {
+  color: #E61929 !important;
+  font-weight: 600 !important;
+}
+
+.vfrc-assistant-info--description {
+  color: #666 !important;
+}
+
+/* === FOOTER LINKS === */
+.vfrc-footer__links-extra-text {
+  color: #888 !important;
+  font-size: 11px !important;
+}
+
+.vfrc-footer__links-extra-text:hover {
+  color: #E61929 !important;
+}
+
+/* === CHAT DIALOG === */
+.vfrc-chat-dialog__container {
+  background: #fafafa !important;
+}
+
+/* === OVERLAY === */
+.vfrc-popper__overlay {
+  background: rgba(0, 0, 0, 0.3) !important;
 }
